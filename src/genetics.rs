@@ -145,9 +145,7 @@ pub fn evolve() {
         train_from_generation,
     ) = get_genetic_variables();
 
-    print!("{esc}[2J{esc}[1;1H", esc = 27 as char);
-
-    let mut half_number = pop_size as f64;
+    print!("{esc}[2J{esc}[1;1H", esc = 27 as char); let mut half_number = pop_size as f64;
     let mut is_allowed = false;
     while half_number >= reproduction_number as f64 {
         half_number = half_number / 2f64;
